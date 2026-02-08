@@ -13,7 +13,7 @@ export const AreaCuadrado = () => {
     return (
 
         <div>
-            <h3>AreaCuadrado</h3>
+            <h3>1. Area de un Cuadrado</h3>
             <span> el area del cuadraro es: {area(10, 10)}</span>
         </div>
     )
